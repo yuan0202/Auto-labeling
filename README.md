@@ -62,6 +62,8 @@ Our framework introduces a semi-automated pipeline leveraging **Spatial Similari
 Clone the repository and install the dependencies:
 
 ```bash
-git clone [https://github.com/yuan0202/Auto-labeling.git](https://github.com/yuan0202/Auto-labeling.git)
+git clone https://github.com/yuan0202/Auto-labeling.git
 cd Auto-labeling
 pip install -r requirement.txt
+
+```

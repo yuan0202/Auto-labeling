@@ -13,7 +13,8 @@ dist/
 *.spec
 
 # 作業系統暫存
-.DS_Store (Mac)
+.DS_Store
+__pycache__/
 Thumbs.db (Windows)
 
 # EasyOCR 模型 (如果檔案太大，建議不推，讓 Actions 自動下載)
